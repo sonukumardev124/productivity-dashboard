@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>DOM project</title>
+         <link rel="stylesheet" href="style.css">
+         <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+         <div id="main">
+                  <section class="theme">
+                           <nav>
+                                    <h2>Productivity DashBoard</h2>
+                                    <h2 class="change-theme">Change theme</h2>
+                           </nav>
+                  </section>
+                  <section class="allElems">
+                           <header>
+                                    <div class="header1">
+                                             <h2>05 April 2026</h2>
+                                             <h1>Saturday, 1:00 pm</h1>
+                                             <h4>Hazaribag (JH)</h4>
+                                    </div>
+                                    <div class="header2">
+                                             <h2>20°C</h2>
+                                             <h4>Light rain</h4>
+                                             <h3 class="precipitation">Precipitation: 35%</h3>
+                                             <h3 class="humidity">Humidity: 49%</h3>
+                                             <h3 class="wind">Wind: 10km/h</h3>
+                                    </div>
+                           </header>
+                           <div class="allFeatures">
+                                    <div class="todo elem" id="0">
+                                             <img src="https://i.pinimg.com/736x/bb/e1/83/bbe183a60c40e54645d1ef34e516fc6c.jpg"
+                                                      alt="">
+                                             <h2>To Do List</h2>
+                                    </div>
+                                    <div class="daily elem" id="1">
+                                             <img src="https://i.pinimg.com/1200x/d9/52/ec/d952ecb0cf02a452c9a921d82dc43913.jpg"
+                                                      alt="">
+                                             <h2>Daily planner</h2>
+                                    </div>
+                                    <div class="moti elem" id="2">
+                                             <img src="https://i.pinimg.com/736x/2d/c9/ab/2dc9ab6d2f8d527a39b0a5938161b5aa.jpg"
+                                                      alt="">
+                                             <h2>Motivation</h2>
+                                    </div>
+                                    <div class="pomo elem" id="3">
+                                             <img src="https://i.pinimg.com/736x/65/c4/ee/65c4eeeb32b89e9bc1ff88bcd6819b40.jpg"
+                                                      alt="">
+                                             <h2>Pomodoro Timer</h2>
+                                    </div>
+                                    <div class="goals elem" id="4">
+                                             <img src="https://i.pinimg.com/736x/36/fd/02/36fd02a7b1c61a7b9b328253240e135a.jpg"
+                                                      alt="">
+                                             <h2>Daily Goals</h2>
+                                    </div>
+                           </div>
+                  </section>
+                  <section>
+                           <div class="fullElem todo-list-fullpage">
+                                    <button class="back" id="0">Close</button>
+                                    <h2>Your Personalised Task List</h2>
+                                    <div class="todo-container">
+                                             <div class="addTask">
+                                                      <form>
+                                                               <!-- <h3>Add Task</h3> -->
+                                                               <input id="task-input" type="text"
+                                                                        placeholder="Enter Task">
+                                                               <textarea placeholder="Enter Details" name="" id=""
+                                                                        cols="30" rows="10"></textarea>
+                                                               <div class="mark-imp">
+                                                                        <input type="checkbox" name="" id="check">
+                                                                        <label for="check">Mark as Important!</label>
+                                                               </div>
+                                                               <button>Add Task</button>
+                                                      </form>
+                                             </div>
+                                             <div class="allTask">
+                                                      <!-- <div class="task">
+                                                               <h5>Gym Jao</h5>
+                                                               <button>Mark as Completed</button>
+                                                      </div>
+                                                      <div class="task">
+                                                               <h5>Gym Jao</h5>
+                                                               <button>Mark as Completed</button>
+                                                      </div>
+                                                       -->
+
+
+                                             </div>
+
+                                    </div>
+                           </div>
+                  </section>
+                  <section>
+                           <div class="fullElem daily-planner-fullpage">
+                                    <button class="back" id="1">Close</button>
+                                    <h2>Plan Your Day to be more Productive</h2>
+                                    <div class="day-planner">
+                                             <!-- <div class="day-planner-time">
+                                                      <p>6:00-7:00</p>
+                                                      <input type="text" placeholder="...">
+                                             </div> -->
+
+
+
+                                    </div>
+                  </section>
+                  <section>
+                           <!-- Motivation -->
+                           <div class="fullElem Motivational-fullpage">
+                                    <button class="back" id="2">Close</button>
+                                    <div class="motivation-container">
+                                             <div class="motivation-wrapper">
+                                                      <img src="./icons8-quote-100.png" alt="">
+                                                      <div class="motivation-1">
+                                                               <h2>Quote of the Day</h2>
+                                                      </div>
+                                                      <div class="motivation-2">
+                                                               <h1>Lorem ipsum dolor sit amet, consectetur adipisicing
+                                                                        elit. Praesentium asperiores pariatur quidem
+                                                                        accusamus quo. Nisi.</h1>
+                                                      </div>
+                                                      <div class="motivation-3">
+                                                               <h2>Sonu Gupta(skbd)</h2>
+                                                      </div>
+                                             </div>
+                                    </div>
+
+                           </div>
+                  </section>
+                  <section>
+                           <div class="fullElem pomodoro-fullpage">
+                                    <button class="back" id="3">Close</button>
+                                    <h2>Study with me!</h2>
+
+                                    <h4 class="session">Work Session</h4>
+                                    <div class="pomo-timer">
+                                             <h1>25:00</h1>
+                                             <button class="start-timer">Start</button>
+                                             <button class="pause-timer">Pause</button>
+                                             <button class="reset-timer">Reset</button>
+                                    </div>
+                           </div>
+                  </section>
+                  <section>
+                           <div class="fullElem daily-goals-fullpage">
+                                    <button class="back" id="4">Close</button>
+                                    <h1>Daily Goals</h1>
+                           </div>
+                  </section>
+         </div>
+         <script src="script.js"></script>
+</body>
+
+</html>
